@@ -1,3 +1,5 @@
+*~
+*.swp
 .hugo_build.lock
 dist/
 public/
